@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.9.10 · 2026-12-05
+
+Game version: Empyrion 1.20.1 (build 5232) · Reforged Eden 2
+
+**New since 0.8.0**
+
+- **Scenario library.** Browse installed Empyrion and RE2 structures alongside personal and Workshop blueprints. Cards use the supplied image or generate an isometric sketch in the background for visible prefabs up to 8 MiB. Editing uses a copy. Protected game, world and Workshop folders cannot be overwritten. A partially recognised prefab can be inspected, with missing parts listed and EPB export disabled.
+- **3D printing and modelling.** Export the whole build as binary STL, component-based 3MF or Wavefront OBJ. Set millimetres per grid cell and see the physical dimensions, including rotated parts. 3MF reuses repeated meshes. Check thin walls, open shells and overlapping parts in your slicer.
+- **Deck plans and X-ray inspection.** Search an illustrated inventory by group, type and individual placement. Selecting a device opens its deck and highlights its footprint. Click a cell to select its entry, orbit the part through a translucent hull, or jump directly to that instance in first-person build mode.
+- **Large blueprint navigation.** Decks and inventory labels are cached. On an already-open 609,206-block project, the first visit to Blueprint took 117 ms and revisiting a deck took 0.2 ms in the desktop test.
+- **Factory compatibility.** Preview removal or replacement of incompatible devices for the selected scenario. See which parts change and why others cannot be replaced. Checks cover fit, mounting, device limits and the last primary core. Apply to the working copy and undo the entire change in one step. Affected devices can lose their settings and signal assignments.
+- **Factory portraits.** Save a custom JPEG next to the EPB. Compose one, two or four views with independent angle, zoom, background, layer cut and visible categories. Add a styled title, block and device counts and the scenario name. The live preview updates while editing and the layout carries over to the next project.
+- **Compartments and balance.** Check ventilated spaces or a point inside a room for a path to the exterior. Jump to marked openings. Compare the geometric centre with the dry centre of mass and see the offset in metres. Material-based masses now include all 56,354 blocks of MCRN-Leviathan-SC.
+- **Filming and interface.** Choose a background in one thumbnail gallery. Five 8192 × 4096 panoramas are shared between photo/video and Factory portraits. The two orbital scenes add environment reflections. Input fields follow the dark theme and the library source filter now reads “All projects”.
+- **EPB compatibility.** Read rotation codes 24–31 and retain their original encoding on save while the orientation is unchanged. BA_AlienTowerV2a now opens with all 506 blocks. RE2 Factory checks also recognise devices supplied by the installed scenario across Steam libraries.
+
 ## 0.8.0 · 2026-11-21
 
 Game version: Empyrion 1.20.1 (build 5232) · Reforged Eden 2

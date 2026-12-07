@@ -2,13 +2,13 @@
 <h1 align="center">EGS-BBS</h1>
 <p align="center">Empyrion Galactic Survival: Build &amp; Blueprint Ships</p>
 <p align="center">
-  <a href="https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.9.10"><img src="assets/navigation/app.svg" height="44" alt="EGS-BBS 0.9.10"></a>
+  <a href="https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.9.11"><img src="assets/navigation/app.svg" height="44" alt="EGS-BBS 0.9.11"></a>
   <a href="https://store.steampowered.com/news/app/383120"><img src="assets/navigation/game.svg" height="44" alt="Empyrion 1.20.1 · 5232"></a>
   <a href="CHANGELOG.ru.md"><img src="assets/navigation/active-ru.svg" height="44" alt="Активная разработка"></a>
 </p>
 <p align="center">
   <a href="README.md"><img src="assets/navigation/language-ru.svg" height="44" alt="English"></a>
-  <a href="https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.9.10"><img src="assets/navigation/download-ru.svg" height="44" alt="Скачать"></a>
+  <a href="https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.9.11"><img src="assets/navigation/download-ru.svg" height="44" alt="Скачать"></a>
   <a href="CHANGELOG.ru.md"><img src="assets/navigation/notes-ru.svg" height="44" alt="Что нового"></a>
   <a href="docs/TRUST.md"><img src="assets/navigation/architecture-ru.svg" height="44" alt="Как устроено"></a>
   <a href="docs/DEPENDENCIES.md"><img src="assets/navigation/licenses-ru.svg" height="44" alt="Лицензии"></a>
@@ -18,7 +18,7 @@
 
 Бесплатный локальный редактор Empyrion и Reforged Eden 2 для Windows. Откройте чертёж до **2 000 000 блоков**, найдите устройство внутри корпуса и перейдите к нему в режиме строительства. Сохраните `.epb` для фабрики, масштабную модель для слайсера или видео сборки.
 
-![Kamonohashi MKIV · EGS-BBS 0.9.10](assets/v0910-hero-ru.webp)
+![Kamonohashi MKIV · EGS-BBS 0.9.11](assets/v0910-hero-ru.webp)
 
 ## Что добавлено с версии 0.8.0
 
@@ -60,7 +60,7 @@
 | ОС | Windows 10 или 11, x64 |
 | Процессор и память | Многоядерный x64. ОЗУ от 16 ГБ, для мегапроектов — 32 ГБ |
 | Видеокарта | WebGL 2. Для мегапроектов и фоторежима — дискретная карта с 8 ГБ видеопамяти |
-| Диск и игра | SSD, несколько свободных ГБ для кэша. Установленная Empyrion, для блоков RE2 — скачанный сценарий |
+| Диск и игра | SSD, несколько свободных ГБ для кэша. Достаточно установленной Empyrion. Для блоков и моделей Reforged Eden 2 скачайте этот сценарий отдельно |
 
 На мегапроектах кинематографический режим может работать медленнее 30 FPS. Для редактирования используйте быстрый режим конструктора.
 

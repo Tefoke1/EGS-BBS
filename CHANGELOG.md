@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.11 · 2026-12-07
+
+Game version: Empyrion 1.20.1 (build 5232) · Reforged Eden 2
+
+First-run setup now works with Empyrion alone. Select Steam, SteamLibrary or the game folder. Reforged Eden 2 blocks, models and scenario selection are enabled when the scenario is installed.
+
 ## 0.9.10 · 2026-12-05
 
 Game version: Empyrion 1.20.1 (build 5232) · Reforged Eden 2

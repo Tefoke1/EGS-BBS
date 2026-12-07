@@ -2,13 +2,13 @@
 <h1 align="center">EGS-BBS</h1>
 <p align="center">Empyrion Galactic Survival: Build &amp; Blueprint Ships</p>
 <p align="center">
-  <a href="https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.9.10"><img src="assets/navigation/app.svg" height="44" alt="EGS-BBS 0.9.10"></a>
+  <a href="https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.9.11"><img src="assets/navigation/app.svg" height="44" alt="EGS-BBS 0.9.11"></a>
   <a href="https://store.steampowered.com/news/app/383120"><img src="assets/navigation/game.svg" height="44" alt="Empyrion 1.20.1 · 5232"></a>
   <a href="CHANGELOG.md"><img src="assets/navigation/active-en.svg" height="44" alt="Active development"></a>
 </p>
 <p align="center">
   <a href="README.ru.md"><img src="assets/navigation/language-en.svg" height="44" alt="Русский"></a>
-  <a href="https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.9.10"><img src="assets/navigation/download-en.svg" height="44" alt="Download"></a>
+  <a href="https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.9.11"><img src="assets/navigation/download-en.svg" height="44" alt="Download"></a>
   <a href="CHANGELOG.md"><img src="assets/navigation/notes-en.svg" height="44" alt="What’s new"></a>
   <a href="docs/TRUST.md"><img src="assets/navigation/architecture-en.svg" height="44" alt="How it works"></a>
   <a href="docs/DEPENDENCIES.md"><img src="assets/navigation/licenses-en.svg" height="44" alt="Licenses"></a>
@@ -18,7 +18,7 @@
 
 A free local Windows editor for Empyrion and Reforged Eden 2. Open a blueprint of up to **2,000,000 blocks**, find a device inside the hull and edit it in first person. Save an `.epb` for the Factory, a scale model for your slicer or a film of the build.
 
-![Kamonohashi MKIV · EGS-BBS 0.9.10](assets/v0910-hero-en.webp)
+![Kamonohashi MKIV · EGS-BBS 0.9.11](assets/v0910-hero-en.webp)
 
 ## New since 0.8.0
 
@@ -60,7 +60,7 @@ A free local Windows editor for Empyrion and Reforged Eden 2. Open a blueprint o
 | OS | Windows 10 or 11, x64 |
 | CPU and memory | Multicore x64. 16 GB RAM for typical builds, 32 GB for megaprojects |
 | GPU | WebGL 2. For megaprojects and photo mode, a discrete GPU with 8 GB VRAM |
-| Storage and game | SSD with several GB free for the cache. An installed copy of Empyrion, plus the downloaded scenario for RE2 blocks |
+| Storage and game | SSD with several GB free for the cache. Empyrion alone is enough. Install the optional Reforged Eden 2 scenario to use its blocks and models |
 
 On megaprojects, cinematic mode can run below 30 FPS. Use the fast builder for editing.
 

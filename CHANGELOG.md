@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.10.1 · 2026-12-17
+
+Game version: Empyrion 1.21 (build 5264) · Reforged Eden 2
+
+- Swap outer, inner or all armor, thrusters by thrust direction, fixed guns, turrets and drills. Compare stats, costs and conflicts before applying. Undo the whole refit in one step.
+- Select a Factory resource and jump to its consumers in 3D. Hovering keeps the dialog steady.
+- Dynamic X-ray fades the closest layer as you approach. The default radius is one cell.
+- Search POIs by EPB name or filename. Browse catalog subgroups and device stats. Placement hints, an on-hover block card and visibility reset make switching builds easier.
+- Updated hull import for Empyrion 1.21. Vanilla works on its own. RE2 is detected when installed.
+
 ## 0.9.11 · 2026-12-07
 
 Game version: Empyrion 1.20.1 (build 5232) · Reforged Eden 2

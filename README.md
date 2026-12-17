@@ -1,85 +1,166 @@
-<p align="center"><img src="assets/brand.svg" width="80" alt="EGS-BBS"></p>
-<h1 align="center">EGS-BBS</h1>
-<p align="center">Empyrion Galactic Survival: Build &amp; Blueprint Ships</p>
+# EGS-BBS · Blueprint & Build Ships
+<p align="center"><img src="assets/studio/cover-en.png" width="100%" alt="EGS-BBS · Blueprint inspector and ship and base editor"></p>
+
 <p align="center">
-  <a href="https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.9.11"><img src="assets/navigation/app.svg" height="44" alt="EGS-BBS 0.9.11"></a>
-  <a href="https://store.steampowered.com/news/app/383120"><img src="assets/navigation/game.svg" height="44" alt="Empyrion 1.20.1 · 5232"></a>
-  <a href="CHANGELOG.md"><img src="assets/navigation/active-en.svg" height="44" alt="Active development"></a>
-</p>
-<p align="center">
-  <a href="README.ru.md"><img src="assets/navigation/language-en.svg" height="44" alt="Русский"></a>
-  <a href="https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.9.11"><img src="assets/navigation/download-en.svg" height="44" alt="Download"></a>
-  <a href="CHANGELOG.md"><img src="assets/navigation/notes-en.svg" height="44" alt="What’s new"></a>
-  <a href="docs/TRUST.md"><img src="assets/navigation/architecture-en.svg" height="44" alt="How it works"></a>
-  <a href="docs/DEPENDENCIES.md"><img src="assets/navigation/licenses-en.svg" height="44" alt="Licenses"></a>
-  <a href="#system-requirements"><img src="assets/navigation/hardware-en.svg" height="44" alt="PC requirements"></a>
-  <a href="#roadmap"><img src="assets/navigation/roadmap-en.svg" height="44" alt="Roadmap"></a>
+  <a href="https://github.com/Tefoke1/EGS-BBS/releases/download/v0.10.1/EGS-BBS-0.10.1-windows-x64.zip"><img src="assets/navigation/download-en.svg" height="42" alt="Download for Windows"></a>
+  <a href="https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.10.1"><img src="assets/navigation/app.svg" height="42" alt="EGS-BBS 0.10.1"></a>
+  <a href="https://store.steampowered.com/news/app/383120"><img src="assets/navigation/game.svg" height="42" alt="Empyrion 1.21 · 5264"></a>
+  <a href="CHANGELOG.md"><img src="assets/navigation/active-en.svg" height="42" alt="Active development"></a>
+  <a href="README.ru.md"><img src="assets/navigation/language-en.svg" height="42" alt="Русский"></a>
 </p>
 
-A free local Windows editor for Empyrion and Reforged Eden 2. Open a blueprint of up to **2,000,000 blocks**, find a device inside the hull and edit it in first person. Save an `.epb` for the Factory, a scale model for your slicer or a film of the build.
+**Find a buried thruster, trace a switch or see where your cobalt goes.** Open a personal, Workshop or scenario blueprint on your PC. Inspect it, rebuild a section or start a new ship or base. EGS-BBS is free and works with **Empyrion alone**. Reforged Eden 2 is optional.
 
-![Kamonohashi MKIV · EGS-BBS 0.9.11](assets/v0910-hero-en.webp)
+[Watch the trailer](https://youtu.be/xuxi-RvV9kw) · [Quick start](#start) · [Inspect](#inspect) · [Build](#build) · [Factory](#factory) · [Photo & video](#studio) · [All changes](CHANGELOG.md)
 
-## New since 0.8.0
+## 01  /  Inside the ship
 
-- **Scenario library.** Browse installed Empyrion and RE2 structures alongside personal and Workshop blueprints. Cards use the supplied image or generate an isometric sketch in the background for visible prefabs up to 8 MiB. Editing uses a copy. Protected game, world and Workshop folders cannot be overwritten. A partially recognised prefab can be inspected, with missing parts listed and EPB export disabled.
-- **3D printing and modelling.** Export the whole build as binary STL, component-based 3MF or Wavefront OBJ. Set millimetres per grid cell and see the physical dimensions, including rotated parts. 3MF reuses repeated meshes. Check thin walls, open shells and overlapping parts in your slicer.
-- **Deck plans and X-ray inspection.** Search an illustrated inventory by group, type and individual placement. Selecting a device opens its deck and highlights its footprint. Click a cell to select its entry, orbit the part through a translucent hull, or jump directly to that instance in first-person build mode.
-- **Large blueprint navigation.** Decks and inventory labels are cached. On an already-open 609,206-block project, the first visit to Blueprint took 117 ms and revisiting a deck took 0.2 ms in the desktop test.
-- **Factory compatibility.** Preview removal or replacement of incompatible devices for the selected scenario. See which parts change and why others cannot be replaced. Checks cover fit, mounting, device limits and the last primary core. Apply to the working copy and undo the entire change in one step. Affected devices can lose their settings and signal assignments.
-- **Factory portraits.** Save a custom JPEG next to the EPB. Compose one, two or four views with independent angle, zoom, background, layer cut and visible categories. Add a styled title, block and device counts and the scenario name. The live preview updates while editing and the layout carries over to the next project.
-- **Compartments and balance.** Check ventilated spaces or a point inside a room for a path to the exterior. Jump to marked openings. Compare the geometric centre with the dry centre of mass and see the offset in metres. Material-based masses now include all 56,354 blocks of MCRN-Leviathan-SC.
-- **Filming and interface.** Choose a background in one thumbnail gallery. Five 8192 × 4096 panoramas are shared between photo/video and Factory portraits. The two orbital scenes add environment reflections. Input fields follow the dark theme and the library source filter now reads “All projects”.
-- **EPB compatibility.** Read rotation codes 24–31 and retain their original encoding on save while the orientation is unchanged. BA_AlienTowerV2a now opens with all 506 blocks. RE2 Factory checks also recognise devices supplied by the installed scenario across Steam libraries.
+<table>
+<tr><th width="50%">Orbit the hull</th><th width="50%">Slice along X, Y or Z</th></tr>
+<tr><td align="center"><img src="assets/studio/orbit.gif" width="100%" alt="Kamonohashi MKIV in the 3D viewport"></td><td align="center"><img src="assets/studio/sections.gif" width="100%" alt="Successive cuts through the same ship on three axes"></td></tr>
+</table>
 
-## See it in the editor
+### New in 0.10.1
 
-![Select a lamp on its deck, then inspect the same light through the hull](assets/v0910-decks-en.gif)
+| What you want to do | Where to go |
+| --- | --- |
+| Upgrade armor without changing the cabin | **Replace** → outer hull. Check the highlighted cells first. |
+| Compare lift before buying new thrusters | Select a thrust direction and compare mass, acceleration, power, CPU and Factory costs. |
+| Find the expensive device in a crowded ship | Select a Factory resource, pick a consumer and jump to its position. |
+| See through the wall in front of you | Turn on **Dynamic X-ray** in scene settings. Move closer to fade the nearest layer. |
+| Look up a structure you saw in game | Search the library by the name stored in the EPB or by filename. |
 
-![Factory portrait layouts showing one, two and four views](assets/v0910-portraits-en.gif)
+<a name="start"></a>
+## 02  /  From download to first blueprint
 
-![Changing the print scale updates the model’s dimensions](assets/v0910-print-en.gif)
+1. [Download the Windows ZIP](https://github.com/Tefoke1/EGS-BBS/releases/download/v0.10.1/EGS-BBS-0.10.1-windows-x64.zip), extract the entire folder and run **EGS-BBS.exe**. No separate Python or Node installation is needed.
+2. Pick your language and a storage folder for cached models, recovery files and captures. You can reuse this folder after an upgrade.
+3. Select Steam, SteamLibrary or the Empyrion folder. The first launch reads local game files and detects installed Workshop content. No Steam sign-in is required.
+4. Open an `.epb` or browse the library. Start from scratch with **SV** (small vessel), **CV** (capital vessel), **HV** (hover vessel) or **BA** (base).
 
-## Building, engineering and filming
+<table>
+<tr><th width="50%">Find a POI by display name</th><th width="50%">Inspect a base in 3D</th></tr>
+<tr><td align="center"><img src="assets/studio/poi-en.gif" width="100%" alt="Searching for Temporary Drone Base and its internal name"></td><td align="center"><img src="assets/studio/station.gif" width="100%" alt="Sentinel Station seen from different angles"></td></tr>
+</table>
 
-- **Build and paint.** Fly in first person, place rows, rotate or move devices, mirror across X and undo a stroke. Assign forms to twelve slots. Paint individual faces or sample a texture, colour or decal.
-- **Inspect and measure.** Cut along X, Y or Z, peel the outer layers, or isolate a family of devices. Compare six-way thrust, estimated payload and lift at a chosen gravity, power, CPU and Factory resources. Export coordinates to CSV, a deck schedule to Markdown, or print the plan to PDF.
-- **Wire devices.** Set up groups, eight control-panel shortcuts and logic circuits. Follow a signal from a lever or sensor to its receiver and locate the device in 3D.
-- **Record the build.** Export a 4K PNG or H.264 MP4. Combine manual camera flight, an orbit or cinematic shots with individual blocks, layer reveals or a moving cutaway. Set the aspect ratio, frame rate and bitrate. [Watch the trailer](https://youtu.be/xuxi-RvV9kw)
+**Example** · Search for `Temporary Drone Base` in the RE2 library. The matching prefab is `R2BA_XenuDroneBaseStart`. A name supplied by a playfield or translation may differ from the name inside the EPB.
 
-## From download to Factory
+<details>
+<summary>Library previews and protected originals</summary>
 
-1. Extract the ZIP and run **EGS-BBS.exe**. Choose a language and a shared folder for models, recovery saves and captures. The editor locates your Steam library. You can reuse the same storage folder after an update.
-2. Start a project or open a personal, Workshop or scenario blueprint. Choose **Save** to write a personal `.epb`, create its Factory portrait or select a 3D export format.
-3. In game, open **F2 → Blueprints**, select the ship and add it to the Factory. Supply the listed resources and start production.
+Filter by source, scenario or structure type. Cards use an existing preview where available. For visible prefabs up to 8 MiB the editor can generate an isometric sketch in the background. The editor works on copies and protects Workshop, game and world folders. A partially recognized prefab can be inspected with its missing parts listed. EPB export stays disabled for that project.
 
-## System requirements
+</details>
 
-| Component | Recommended |
-|---|---|
-| OS | Windows 10 or 11, x64 |
-| CPU and memory | Multicore x64. 16 GB RAM for typical builds, 32 GB for megaprojects |
-| GPU | WebGL 2. For megaprojects and photo mode, a discrete GPU with 8 GB VRAM |
-| Storage and game | SSD with several GB free for the cache. Empyrion alone is enough. Install the optional Reforged Eden 2 scenario to use its blocks and models |
+<a name="inspect"></a>
+## 03  /  Inspection and diagnostics
 
-On megaprojects, cinematic mode can run below 30 FPS. Use the fast builder for editing.
+<table>
+<tr><th width="50%">Isolate device families</th><th width="50%">Dynamic X-ray at close range</th></tr>
+<tr><td align="center"><img src="assets/studio/layers.gif" width="100%" alt="Hiding systems one by one on Thanatos"></td><td align="center"><img src="assets/studio/xray.gif" width="100%" alt="Approaching the hull to reveal an interior device"></td></tr>
+</table>
 
-## Download safety and usage
+- **Visibility** · Limit a slice to one deck, peel the outer shell or hide whole categories. Opening another blueprint restores every category. Hover over a block to see its card in the viewport.
+- **Dynamic X-ray** · Start with the default one-cell radius. Adjust transparency, softness, view direction and hull-only filtering. Back away to restore the surface.
 
-Download the Windows ZIP from Releases. The EXE is unsigned. Each release includes `SHA256SUMS.txt` and a verification report. The editor reads models and textures from your installed game. [How to verify the archive](docs/TRUST.md#english)
+<table>
+<tr><th width="50%">Airtightness and leaks</th><th width="50%">Mass distribution</th></tr>
+<tr><td align="center"><img src="assets/studio/airtight.gif" width="100%" alt="Airtightness overlay on the hull"></td><td align="center"><img src="assets/studio/balance.gif" width="100%" alt="Center of mass markers on Thanatos"></td></tr>
+</table>
 
-You can use the editor for free, change or reuse its original code and share your own versions without asking the author. The software is provided as is, without warranty. Do not use it to deliberately harm other players or claim someone else’s work as your own.
+| Check | What to look for |
+| --- | --- |
+| Air | Trace a path from a ventilated compartment to a breach. Pick an air cell to test a room without a vent. |
+| Balance | Compare the reference center with the mass-weighted center. Check how far it shifts and which blocks lack mass data. |
+| Performance | Inspect CPU, power, mass and thrust in six directions. Set gravity to estimate vertical lift and payload on SVs and CVs. Verify estimates in game. |
 
-## Roadmap
+<table>
+<tr><th width="50%">Find a specific block on a deck</th><th width="50%">Mirror construction across X</th></tr>
+<tr><td align="center"><img src="assets/studio/deck-en.gif" width="100%" alt="Highlighting individual lights on their deck"></td><td align="center"><img src="assets/studio/mirror.gif" width="100%" alt="Building matching halves around the symmetry plane"></td></tr>
+</table>
 
-![Shipped features and planned improvements](assets/roadmap-en.svg)
+**Blueprint view** · Expand the illustrated inventory from group to block type to individual placement. Select an item to switch decks and highlight it. Click a cell to find its inventory entry. Jump to 3D or first-person building. Export coordinates to CSV, save a Markdown schedule or print the plan to PDF.
 
-## Support and credits
+<a name="build"></a>
+## 04  /  Building, painting and refits
 
-Created by **AlienLorem (Tefoke1)**. If the editor helped with your build, you can support development.
+<p align="center"><img src="assets/studio/catalog-en.gif" width="710" alt="Catalog groups and device information on hover"><br><sub>Browse subgroups or search by name, ID or purpose. Hover for device data.</sub></p>
 
-<a href="https://boosty.to/alienlorem/donate"><img src="assets/boosty-en.svg" width="270" alt="Support the author on Boosty"></a>
+| Control | Action |
+| --- | --- |
+| **F** | Enter or leave first-person building. Fly inside the model to edit it. |
+| **B** | Build, move, rotate or remove parts. Right-click with an empty hand to open the catalog. |
+| **V** | Paint a face. Right-click for the palette, middle-click to sample a color, texture or decal. |
+| **1 … =** | Assign a part or swatch to one of twelve slots while hovering over it. |
 
-The screenshots and animations show [Kamonohashi MKIV [RE] on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2824045585).
+Build rows and mirrored sections. Pick hull material and shape separately. Device cards show available scenario data such as thrust, power, medical effects and weapon damage. Direct hits and blast damage are listed separately. Placement hints flag orientation issues.
 
-[Report an issue](https://github.com/Tefoke1/EGS-BBS/issues)
+<table>
+<tr><th width="50%">Choose which armor to change</th><th width="50%">Select by thrust direction</th></tr>
+<tr><td align="center"><img src="assets/studio/armor.gif" width="100%" alt="Previewing all, inner and outer hull scopes"></td><td align="center"><img src="assets/studio/thrusters.gif" width="100%" alt="Selecting groups of thrusters by thrust direction"></td></tr>
+</table>
+
+**Replace** · Preview the affected blocks, costs and conflicts. Apply the group in one operation and undo or redo it together.
+
+- **Hull** · Select all, outside, inside or an XYZ range. An exterior face touches air connected to the outside through adjacent faces. You can exclude recesses and keep direct exposure only.
+- **Propulsion** · Filter by model or direction of force. Forward means the ship accelerates forward. Compare speed and acceleration estimates, lift reserve and energy demand. Hover modules have their own HV selection.
+- **Weapons and tools** · Select fixed guns, turrets or drills separately. Check fit, occupied cells, mounting and scenario limits before applying.
+
+### Devices and signal logic
+
+<p align="center"><img src="assets/studio/signals-en.gif" width="950" alt="Device groups, control panel and signal logic panels"><br><sub>Follow a signal from a switch or sensor to its receiver.</sub></p>
+
+Organize device groups, assign eight control-panel shortcuts, inspect logic circuits and locate connected devices in 3D.
+
+<a name="factory"></a>
+## 05  /  Factory and export
+
+<p align="center"><img src="assets/studio/cost-en.gif" width="950" alt="Factory resource list and the devices that use each resource"><br><sub>Hover to see the cost breakdown. Select a resource to inspect its consumers in 3D.</sub></p>
+
+**Where did the cobalt go?** The Factory follows recipes back to the blocks on your ship. Compare quantities and shares, then step through the matching devices. The list scrolls independently of the project and save dialogs.
+
+<table>
+<tr><th width="50%">Resolve incompatible blocks</th><th width="50%">Set physical print size</th></tr>
+<tr><td align="center"><img src="assets/studio/repair-en.gif" width="100%" alt="Previewing changes required by the target scenario"></td><td align="center"><img src="assets/studio/print-en.gif" width="100%" alt="Print scale and output dimensions in the save dialog"></td></tr>
+</table>
+
+| Output | Workflow |
+| --- | --- |
+| **Empyrion · EPB** | Choose the target scenario. Preview removal or compatible replacements and review unresolved parts. Save a personal copy, then use **F2 → Blueprints → Factory** in game. |
+| **Factory preview · JPEG** | Frame one view or a collage. Set the angle, zoom, layers and cutaway per panel. Add a styled name, scenario, block and device counts. Reuse the settings on the next project. |
+| **3MF · STL · OBJ** | Export the whole build. Enter millimeters per grid cell and check the resulting dimensions. 3MF reuses repeated parts. Inspect thin walls and overlapping shells in a slicer. |
+
+> **Keep the original.** Back up saves before changing scenario content. A modified POI can break scenario logic. Check signals, special device settings and Factory acceptance in game.
+
+<a name="studio"></a>
+## 06  /  Photo and video
+
+<p align="center"><img src="assets/studio/portrait-en.gif" width="680" alt="Single, split and four-view Factory preview layouts"><br><sub>Design a live Factory preview and save it alongside the blueprint.</sub></p>
+
+<table>
+<tr><th width="50%">Five 8K panoramas</th><th width="50%">Camera movement</th></tr>
+<tr><td align="center"><img src="assets/studio/panoramas.gif" width="100%" alt="Five space backgrounds on the same ship"></td><td align="center"><img src="assets/studio/film.gif" width="100%" alt="Camera moving around Kamonohashi above a planet"></td></tr>
+</table>
+
+Adjust lighting, exposure and framing. Fly manually, orbit the ship or arrange cinematic shots on the timeline. Reveal the build block by block, layer by layer or with a moving cut. Export a **4K PNG** or **H.264 MP4** with your choice of aspect ratio, frame rate and bitrate.
+
+## 07  /  System and support
+
+| Requirement | Recommendation |
+| --- | --- |
+| Windows | 10 or 11, x64 · multicore CPU · SSD with several GB free for the cache |
+| Memory | 16 GB RAM for typical ships, 32 GB for large projects. Editor limit of **2,000,000 blocks**. |
+| Graphics | WebGL 2. A dedicated GPU with 8 GB VRAM is recommended for large models and photo mode. |
+
+<details>
+<summary>File verification, permissions and third-party software</summary>
+
+The executable is unsigned. Compare the SHA-256 hash of the ZIP with `SHA256SUMS.txt` in the [release](https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.10.1). [Verification guide](docs/TRUST.md#english) · [Dependencies and licenses](docs/DEPENDENCIES.md)
+
+You may use the editor for free, modify and reuse its original code and share your own versions without asking. It is provided as is, without warranty. Do not claim others’ work as your own or use the editor to harm other players.
+
+</details>
+
+Created by **AlienLorem (Tefoke1)**. [Report a problem](https://github.com/Tefoke1/EGS-BBS/issues) · [Community thread](https://empyriononline.com/threads/tool-egs-bbs-blueprint-build-ships.103177/) · [Support development on Boosty](https://boosty.to/alienlorem/donate)
+
+Workshop builds shown here · [Kamonohashi MKIV](https://steamcommunity.com/sharedfiles/filedetails/?id=2824045585) · [Alexander – Destroyer](https://steamcommunity.com/sharedfiles/filedetails/?id=1439615050) · [Thanatos](https://steamcommunity.com/sharedfiles/filedetails/?id=1090967294) · [Sentinel Station](https://steamcommunity.com/sharedfiles/filedetails/?id=1297771046)

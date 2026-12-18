@@ -11,6 +11,8 @@
 
 **Find a buried thruster, trace a switch or see where your cobalt goes.** Open a personal, Workshop or scenario blueprint on your PC. Inspect it, rebuild a section or start a new ship or base. EGS-BBS is free and works with **Empyrion alone**. Reforged Eden 2 is optional.
 
+**[EGS-BBS website](https://tefoke1.github.io/EGS-BBS/)** · [Open an EPB file](https://tefoke1.github.io/EGS-BBS/open-epb/) · [Fix forbidden blocks](https://tefoke1.github.io/EGS-BBS/factory/) · [3D print scale calculator](https://tefoke1.github.io/EGS-BBS/3d-printing/)
+
 [Watch the trailer](https://youtu.be/xuxi-RvV9kw) · [Quick start](#start) · [Inspect](#inspect) · [Build](#build) · [Factory](#factory) · [Photo & video](#studio) · [All changes](CHANGELOG.md)
 
 ## 01  /  Inside the ship

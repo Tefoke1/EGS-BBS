@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to 3D print an Empyrion ship | EGS-BBS</title>
+<meta name="description" content="Convert an Empyrion blueprint to STL, 3MF or OBJ with EGS-BBS. Set a physical scale in millimetres per block and check the exported mesh in your slicer.">
+<link rel="canonical" href="https://tefoke1.github.io/EGS-BBS/3d-printing/">
+<link rel="alternate" hreflang="en" href="https://tefoke1.github.io/EGS-BBS/3d-printing/">
+<link rel="alternate" hreflang="ru" href="https://tefoke1.github.io/EGS-BBS/ru/3d-printing/">
+<link rel="alternate" hreflang="x-default" href="https://tefoke1.github.io/EGS-BBS/3d-printing/">
+<meta property="og:site_name" content="EGS-BBS">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="How to 3D print an Empyrion ship | EGS-BBS">
+<meta property="og:description" content="Convert an Empyrion blueprint to STL, 3MF or OBJ with EGS-BBS. Set a physical scale in millimetres per block and check the exported mesh in your slicer.">
+<meta property="og:url" content="https://tefoke1.github.io/EGS-BBS/3d-printing/">
+<meta property="og:image" content="https://tefoke1.github.io/EGS-BBS/media/cover-en.png">
+<meta property="og:image:alt" content="EGS-BBS · Kamonohashi MKIV">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0e14">
+<link rel="icon" href="../media/mark.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/woff2" href="../media/latin.woff2" crossorigin>
+<link rel="stylesheet" href="../site.css">
+<script defer src="../site.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"How to 3D print an Empyrion ship","image":"https://tefoke1.github.io/EGS-BBS/media/cover-en.png","author":{"@type":"Person","name":"AlienLorem","url":"https://github.com/Tefoke1"},"description":"Convert an Empyrion blueprint to STL, 3MF or OBJ with EGS-BBS. Set a physical scale in millimetres per block and check the exported mesh in your slicer.","inLanguage":"en","url":"https://tefoke1.github.io/EGS-BBS/3d-printing/","mainEntityOfPage":"https://tefoke1.github.io/EGS-BBS/3d-printing/"}</script>
+</head>
+<body class="article-page">
+<a class="skip" href="#content">Skip to content</a>
+<header><div class="wrap navrow">
+  <a class="brand" href="../"><img alt="" src="../media/mark.svg" width="35" height="35">EGS-BBS</a>
+  <nav id="nav" aria-label="Main"><a href="../#explore">Explore</a><a href="../#guides">Guides</a><a href="../#install">Installation</a><a href="../#faq">FAQ</a></nav>
+  <div class="actions">
+    <div class="language"><a lang="en" hreflang="en" aria-label="English" aria-current="page" href="../3d-printing/">EN</a><a lang="ru" hreflang="ru" aria-label="Русский"  href="../ru/3d-printing/">RU</a></div>
+    <a href="https://github.com/Tefoke1/EGS-BBS" class="repo">GitHub <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M7 6h11v11"/></svg></a>
+    <button type="button" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav" hidden><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></svg></button>
+  </div>
+ </div></header>
+<main id="content" class="reader wrap">
+   <a class="back" href="../#guides"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg>All guides</a>
+   <article><h1>How to 3D print an Empyrion ship</h1><p class="intro">Say your ship is 100 cells long and you want a model 180 mm long. Enter 180 and 100 below. The result is the printed length of one block edge in EGS-BBS.</p>
+   <div class="scale">
+     <label>Length in mm<input id="mm" type="number" min="0.001" step="any" value="180" required></label>
+     <label>Length in cells<input id="cells" type="number" min="1" step="1" value="100" required></label>
+     <div>Block edge, mm<output for="mm cells" aria-live="polite">1.8</output></div>
+   </div><noscript>Divide the desired length by the cell count.</noscript>
+   <h2>1. Choose the export format</h2><p>Open the blueprint and go to <b>Save → File format</b>. Try <b>3MF</b> for a project with repeated parts. Choose <b>STL</b> for a triangle mesh or <b>OBJ</b> to edit the model in a 3D application.</p><h2>2. Enter the block size</h2><p>Copy the result above into <b>Printed block edge</b>. Check <b>Overall print size</b> against your build plate. Protruding devices may change the final dimensions. Reduce the scale if any axis is too long.</p><figure class="demo"><img src="../media/size-en.webp" alt="Printed block edge in millimetres and overall export dimensions" loading="lazy">
+   <figcaption>Printed block edge in millimetres and overall export dimensions<button type="button" data-motion="../media/size-en.gif" data-start="Play demo" data-stop="Stop" hidden>Play demo</button></figcaption></figure><h2>3. Inspect the exported model</h2><p>Select <b>Export for printing</b>. The file includes the whole model, even if the viewport shows a cutaway. Open it in your slicer, confirm the units and step through the layers.</p>
+   <aside>Look for thin fins, floating parts, gaps and overlapping shells. Repair or join geometry where needed. In-game airtightness cannot confirm that a mesh is printable.</aside>
+   <div class="buttons"><a class="cta" href="../#install"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Install EGS-BBS</a><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3858109986">Full guide on Steam<svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M7 6h11v11"/></svg></a></div>
+   </article>
+   <section><h2>More guides</h2><a class="tile" href="../open-epb/">
+  <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5M8 20H3v-5"/><circle cx="12" cy="12" r="4.5"/></svg>
+  <div><h3>Open a Workshop blueprint</h3><p>Open an .epb file on Windows, find a Workshop ship or a Reforged Eden 2 POI, then locate a hidden device on its deck.</p></div><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="tile" href="../factory/">
+  <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>
+  <div><h3>Fix a rejected Factory blueprint</h3><p>Find forbidden blocks in a Workshop ship, preview replacements for vanilla Empyrion or Reforged Eden 2 and check the resource cost before saving.</p></div><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></section></main>
+<footer><div class="wrap">
+  <div class="footrow"><a class="brand" href="../"><img alt="" src="../media/mark.svg" width="35" height="35">EGS-BBS</a>
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3858109986">Steam guide</a>
+  <a href="https://empyriononline.com/threads/tool-egs-bbs-blueprint-build-ships.103177/">Empyrion forum</a>
+  <a href="https://github.com/Tefoke1/EGS-BBS/issues">Report an issue</a>
+  <a href="https://github.com/Tefoke1/EGS-BBS/releases">Releases</a>
+  <a href="../sitemap.xml">Sitemap</a></div>
+  <p>Independent community tool by AlienLorem. Empyrion – Galactic Survival is a game by Eleon Game Studios.</p>
+  <p>Workshop builds shown · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2824045585">Kamonohashi MKIV</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1090967294">Thanatos</a></p>
+ </div></footer>
+</body></html>

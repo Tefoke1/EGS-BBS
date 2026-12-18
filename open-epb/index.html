@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to open an Empyrion EPB file | EGS-BBS</title>
+<meta name="description" content="Open an .epb file on Windows, find a Workshop ship or a Reforged Eden 2 POI, then locate a hidden device on its deck.">
+<link rel="canonical" href="https://tefoke1.github.io/EGS-BBS/open-epb/">
+<link rel="alternate" hreflang="en" href="https://tefoke1.github.io/EGS-BBS/open-epb/">
+<link rel="alternate" hreflang="ru" href="https://tefoke1.github.io/EGS-BBS/ru/open-epb/">
+<link rel="alternate" hreflang="x-default" href="https://tefoke1.github.io/EGS-BBS/open-epb/">
+<meta property="og:site_name" content="EGS-BBS">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="How to open an Empyrion EPB file | EGS-BBS">
+<meta property="og:description" content="Open an .epb file on Windows, find a Workshop ship or a Reforged Eden 2 POI, then locate a hidden device on its deck.">
+<meta property="og:url" content="https://tefoke1.github.io/EGS-BBS/open-epb/">
+<meta property="og:image" content="https://tefoke1.github.io/EGS-BBS/media/cover-en.png">
+<meta property="og:image:alt" content="EGS-BBS · Kamonohashi MKIV">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0e14">
+<link rel="icon" href="../media/mark.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/woff2" href="../media/latin.woff2" crossorigin>
+<link rel="stylesheet" href="../site.css">
+<script defer src="../site.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"How to open an Empyrion EPB file","image":"https://tefoke1.github.io/EGS-BBS/media/cover-en.png","author":{"@type":"Person","name":"AlienLorem","url":"https://github.com/Tefoke1"},"description":"Open an .epb file on Windows, find a Workshop ship or a Reforged Eden 2 POI, then locate a hidden device on its deck.","inLanguage":"en","url":"https://tefoke1.github.io/EGS-BBS/open-epb/","mainEntityOfPage":"https://tefoke1.github.io/EGS-BBS/open-epb/"}</script>
+</head>
+<body class="article-page">
+<a class="skip" href="#content">Skip to content</a>
+<header><div class="wrap navrow">
+  <a class="brand" href="../"><img alt="" src="../media/mark.svg" width="35" height="35">EGS-BBS</a>
+  <nav id="nav" aria-label="Main"><a href="../#explore">Explore</a><a href="../#guides">Guides</a><a href="../#install">Installation</a><a href="../#faq">FAQ</a></nav>
+  <div class="actions">
+    <div class="language"><a lang="en" hreflang="en" aria-label="English" aria-current="page" href="../open-epb/">EN</a><a lang="ru" hreflang="ru" aria-label="Русский"  href="../ru/open-epb/">RU</a></div>
+    <a href="https://github.com/Tefoke1/EGS-BBS" class="repo">GitHub <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M7 6h11v11"/></svg></a>
+    <button type="button" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav" hidden><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></svg></button>
+  </div>
+ </div></header>
+<main id="content" class="reader wrap">
+   <a class="back" href="../#guides"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg>All guides</a>
+   <article><h1>How to open an Empyrion EPB file</h1><p class="intro">A Workshop ship looks great from the outside. Where did the builder hide the generator? You can follow a single part from the inventory to its deck without launching the game.</p>
+
+   <h2>1. Open a file or use the library</h2><p>If you have the <b>.epb</b> file, choose <b>Open</b> in EGS-BBS. For a subscription, let Steam finish downloading it, open <b>Library</b> and choose the Workshop source. Clear the structure and scenario filters if a ship is missing.</p><h2>2. Find a base by its in-game name</h2><p>For a POI, look under the installed scenario. In Reforged Eden 2, try <b>Temporary Drone Base</b> or <b>XenuDroneBaseStart</b>. Both can lead to the same prefab. The library searches filenames and names stored inside blueprints. A translated map label can differ.</p><h2>3. Select a specific device</h2><p>Go to <b>Blueprint → Parts inventory</b>. Expand a group, then a model and click one instance. The deck plan switches to the right level. Select a cell to trace it back to the inventory.</p><figure class="demo"><img src="../media/map-en.webp" alt="Selecting a device on the deck plan in EGS-BBS" loading="lazy">
+   <figcaption>Selecting a device on the deck plan in EGS-BBS<button type="button" data-motion="../media/map-en.gif" data-start="Play demo" data-stop="Stop" hidden>Play demo</button></figcaption></figure><h2>4. Inspect the surrounding blocks</h2><p>Choose <b>Show in 3D</b>. Under <b>Builder → Visibility</b>, enable <b>Single layer</b> on Y to isolate the deck. For a closer look, enable Dynamic X-ray in Scene settings. Start with a radius of one cell and <b>Hull only</b>.</p>
+   <aside>If the import report lists omitted parts, you can inspect the model. EPB export stays disabled for incomplete imports. Check that the matching scenario is installed before editing.</aside>
+   <div class="buttons"><a class="cta" href="../#install"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Install EGS-BBS</a><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3858109986">Full guide on Steam<svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M7 6h11v11"/></svg></a></div>
+   </article>
+   <section><h2>More guides</h2><a class="tile" href="../factory/">
+  <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>
+  <div><h3>Fix a rejected Factory blueprint</h3><p>Find forbidden blocks in a Workshop ship, preview replacements for vanilla Empyrion or Reforged Eden 2 and check the resource cost before saving.</p></div><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="tile" href="../3d-printing/">
+  <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zm0 20V12l9-5M3 7l9 5"/></svg>
+  <div><h3>Export an EPB for 3D printing</h3><p>Convert an Empyrion blueprint to STL, 3MF or OBJ with EGS-BBS. Set a physical scale in millimetres per block and check the exported mesh in your slicer.</p></div><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></section></main>
+<footer><div class="wrap">
+  <div class="footrow"><a class="brand" href="../"><img alt="" src="../media/mark.svg" width="35" height="35">EGS-BBS</a>
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3858109986">Steam guide</a>
+  <a href="https://empyriononline.com/threads/tool-egs-bbs-blueprint-build-ships.103177/">Empyrion forum</a>
+  <a href="https://github.com/Tefoke1/EGS-BBS/issues">Report an issue</a>
+  <a href="https://github.com/Tefoke1/EGS-BBS/releases">Releases</a>
+  <a href="../sitemap.xml">Sitemap</a></div>
+  <p>Independent community tool by AlienLorem. Empyrion – Galactic Survival is a game by Eleon Game Studios.</p>
+  <p>Workshop builds shown · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2824045585">Kamonohashi MKIV</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1090967294">Thanatos</a></p>
+ </div></footer>
+</body></html>

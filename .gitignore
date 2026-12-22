@@ -1,0 +1,10 @@
+# Local signing materials stay out of the distribution repository
+*.pem
+*.key
+*.p12
+*.pfx
+*.pk8
+*.jks
+EGS-BBS-Keys.exe
+EGS-BBS-Sign.exe
+installer.json

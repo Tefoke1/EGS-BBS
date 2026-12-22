@@ -2,14 +2,14 @@
 <p align="center"><img src="assets/studio/cover-en.png" width="100%" alt="EGS-BBS · Blueprint inspector and ship and base editor"></p>
 
 <p align="center">
-  <a href="https://github.com/Tefoke1/EGS-BBS/releases/download/v0.10.1/EGS-BBS-0.10.1-windows-x64.zip"><img src="assets/navigation/download-en.svg" height="42" alt="Download for Windows"></a>
-  <a href="https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.10.1"><img src="assets/navigation/app.svg" height="42" alt="EGS-BBS 0.10.1"></a>
+  <a href="https://github.com/Tefoke1/EGS-BBS/releases/download/v0.11.0/EGS-BBS-0.11.0-setup.exe"><img src="assets/navigation/download-en.svg" height="42" alt="Download the Windows installer"></a>
+  <a href="https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.11.0"><img src="assets/navigation/app.svg" height="42" alt="EGS-BBS 0.11.0"></a>
   <a href="https://store.steampowered.com/news/app/383120"><img src="assets/navigation/game.svg" height="42" alt="Empyrion 1.21 · 5264"></a>
   <a href="CHANGELOG.md"><img src="assets/navigation/active-en.svg" height="42" alt="Active development"></a>
   <a href="README.ru.md"><img src="assets/navigation/language-en.svg" height="42" alt="Русский"></a>
 </p>
 
-**Find a buried thruster, trace a switch or see where your cobalt goes.** Open a personal, Workshop or scenario blueprint on your PC. Inspect it, rebuild a section or start a new ship or base. EGS-BBS is free and works with **Empyrion alone**. Reforged Eden 2 is optional.
+**Find a buried thruster, trace a switch or see where your Erestrum goes.** Open a personal, Workshop or scenario blueprint on your PC. Inspect it, rebuild a section or start a new ship or base. EGS-BBS is free and works with **Empyrion alone**. Reforged Eden 2 is optional.
 
 **[EGS-BBS website](https://tefoke1.github.io/EGS-BBS/)** · [Open an EPB file](https://tefoke1.github.io/EGS-BBS/open-epb/) · [Fix forbidden blocks](https://tefoke1.github.io/EGS-BBS/factory/) · [3D print scale calculator](https://tefoke1.github.io/EGS-BBS/3d-printing/)
 
@@ -22,7 +22,13 @@
 <tr><td align="center"><img src="assets/studio/orbit.gif" width="100%" alt="Kamonohashi MKIV in the 3D viewport"></td><td align="center"><img src="assets/studio/sections.gif" width="100%" alt="Successive cuts through the same ship on three axes"></td></tr>
 </table>
 
-### New in 0.10.1
+### New in 0.11.0
+
+The [installed edition](#start) supports updates from GitHub. Click the version number to manage downloads, expand individual release notes, copy diagnostics or support the author on Boosty.
+
+Constructors and shield generators now show their missing textures. Trapdoors and trigger plates load correctly. After Empyrion or RE2 changes, the editor checks the new data before replacing its cache.
+
+### Common tasks
 
 | What you want to do | Where to go |
 | --- | --- |
@@ -35,7 +41,14 @@
 <a name="start"></a>
 ## 02  /  From download to first blueprint
 
-1. [Download the Windows ZIP](https://github.com/Tefoke1/EGS-BBS/releases/download/v0.10.1/EGS-BBS-0.10.1-windows-x64.zip), extract the entire folder and run **EGS-BBS.exe**. No separate Python or Node installation is needed.
+| Windows x64 | First launch | Updates |
+| --- | --- | --- |
+| [Installer](https://github.com/Tefoke1/EGS-BBS/releases/download/v0.11.0/EGS-BBS-0.11.0-setup.exe) | Run setup. Use the Start menu shortcut to reopen EGS-BBS. | Enable automatic downloads from GitHub if you like. You confirm installation. |
+| [Portable ZIP](https://github.com/Tefoke1/EGS-BBS/releases/download/v0.11.0/EGS-BBS-0.11.0-windows-x64.zip) | Extract the entire ZIP into its own folder and run **EGS-BBS.exe**. | Check for new releases in the editor. Download the next ZIP manually. |
+
+**Upgrading from 0.10.1 or earlier?** Run the installer once to get in-app updates. Click the version number to turn off GitHub checks at startup.
+
+1. Choose either edition above. Both include Python and Node.js.
 2. Pick your language and a storage folder for cached models, recovery files and captures. You can reuse this folder after an upgrade.
 3. Select Steam, SteamLibrary or the Empyrion folder. The first launch reads local game files and detects installed Workshop content. No Steam sign-in is required.
 4. Open an `.epb` or browse the library. Start from scratch with **SV** (small vessel), **CV** (capital vessel), **HV** (hover vessel) or **BA** (base).
@@ -157,7 +170,7 @@ Adjust lighting, exposure and framing. Fly manually, orbit the ship or arrange c
 <details>
 <summary>File verification, permissions and third-party software</summary>
 
-The executable is unsigned. Compare the SHA-256 hash of the ZIP with `SHA256SUMS.txt` in the [release](https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.10.1). [Verification guide](docs/TRUST.md#english) · [Dependencies and licenses](docs/DEPENDENCIES.md)
+The updater verifies the Ed25519 signature on release metadata and the SHA-256 of the downloaded package. The EXEs have no Windows Authenticode signature. For manual downloads, compare the installer or ZIP hash with `SHA256SUMS.txt` in the [release](https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.11.0). [Verification guide](docs/TRUST.md#english) · [Dependencies and licenses](docs/DEPENDENCIES.md)
 
 You may use the editor for free, modify and reuse its original code and share your own versions without asking. It is provided as is, without warranty. Do not claim others’ work as your own or use the editor to harm other players.
 

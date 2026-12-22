@@ -2,14 +2,14 @@
 <p align="center"><img src="assets/studio/cover-ru.png" width="100%" alt="EGS-BBS · Инспектор чертежей и конструктор кораблей и баз"></p>
 
 <p align="center">
-  <a href="https://github.com/Tefoke1/EGS-BBS/releases/download/v0.10.1/EGS-BBS-0.10.1-windows-x64.zip"><img src="assets/navigation/download-ru.svg" height="42" alt="Скачать для Windows"></a>
-  <a href="https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.10.1"><img src="assets/navigation/app.svg" height="42" alt="EGS-BBS 0.10.1"></a>
+  <a href="https://github.com/Tefoke1/EGS-BBS/releases/download/v0.11.0/EGS-BBS-0.11.0-setup.exe"><img src="assets/navigation/download-ru.svg" height="42" alt="Скачать установщик для Windows"></a>
+  <a href="https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.11.0"><img src="assets/navigation/app.svg" height="42" alt="EGS-BBS 0.11.0"></a>
   <a href="https://store.steampowered.com/news/app/383120"><img src="assets/navigation/game.svg" height="42" alt="Empyrion 1.21 · 5264"></a>
   <a href="CHANGELOG.ru.md"><img src="assets/navigation/active-ru.svg" height="42" alt="В активной разработке"></a>
   <a href="README.md"><img src="assets/navigation/language-ru.svg" height="42" alt="English"></a>
 </p>
 
-**Найдите двигатель за обшивкой, проследите сигнал от рычага или выясните, куда уходит кобальт.** Откройте личный чертёж, работу из Мастерской или постройку из сценария. Изучите её изнутри, переделайте часть корпуса или начните с нуля. Редактор бесплатный, работает локально. **Достаточно одной Empyrion.** Reforged Eden 2 подключается по желанию.
+**Найдите двигатель за обшивкой, проследите сигнал от рычага или выясните, куда уходит эреструм.** Откройте личный чертёж, работу из Мастерской или постройку из сценария. Изучите её изнутри, переделайте часть корпуса или начните с нуля. Редактор бесплатный, работает локально. **Достаточно одной Empyrion.** Reforged Eden 2 подключается по желанию.
 
 **[Сайт EGS-BBS](https://tefoke1.github.io/EGS-BBS/ru/)** · [Как открыть EPB](https://tefoke1.github.io/EGS-BBS/ru/open-epb/) · [Запрещённые блоки](https://tefoke1.github.io/EGS-BBS/ru/factory/) · [Калькулятор масштаба для 3D-печати](https://tefoke1.github.io/EGS-BBS/ru/3d-printing/)
 
@@ -22,7 +22,13 @@
 <tr><td align="center"><img src="assets/studio/orbit.gif" width="100%" alt="Kamonohashi MKIV в трёхмерном окне"></td><td align="center"><img src="assets/studio/sections.gif" width="100%" alt="Разрезы корабля по трём осям"></td></tr>
 </table>
 
-### Новое в 0.10.1
+### Новое в 0.11.0
+
+[Установленная версия](#start) получает обновления с GitHub. Нажмите на номер версии, чтобы настроить загрузку, открыть историю изменений, скопировать диагностику или поддержать автора на Boosty.
+
+Исправлены текстуры конструкторов и генераторов щита, загрузка люков и нажимных плит. После обновления Empyrion или RE2 редактор проверяет новые данные перед заменой кэша.
+
+### Частые задачи
 
 | Задача | Как решить |
 | --- | --- |
@@ -35,7 +41,14 @@
 <a name="start"></a>
 ## 02  /  От скачивания до первого чертежа
 
-1. [Скачайте ZIP для Windows](https://github.com/Tefoke1/EGS-BBS/releases/download/v0.10.1/EGS-BBS-0.10.1-windows-x64.zip), распакуйте всю папку и запустите **EGS-BBS.exe**. Python и Node отдельно устанавливать не нужно.
+| Windows x64 | Как запустить | Обновления |
+| --- | --- | --- |
+| [Установщик](https://github.com/Tefoke1/EGS-BBS/releases/download/v0.11.0/EGS-BBS-0.11.0-setup.exe) | Запустите установщик. Ярлык появится в меню «Пуск». | Можно включить автозагрузку с GitHub. Установку подтверждаете вы. |
+| [Переносной ZIP](https://github.com/Tefoke1/EGS-BBS/releases/download/v0.11.0/EGS-BBS-0.11.0-windows-x64.zip) | Распакуйте архив в отдельную папку и запустите **EGS-BBS.exe**. | Редактор проверяет наличие выпусков. Новый ZIP скачивайте вручную. |
+
+**Переход с 0.10.1 и более ранних версий.** Чтобы получать обновления в редакторе, один раз запустите установщик. В настройках версии можно отключить проверку GitHub при запуске.
+
+1. Выберите один из вариантов выше. Python и Node.js уже в комплекте.
 2. Выберите язык и папку для моделей, резервных копий и съёмок. После обновления можно указать прежнюю папку.
 3. Укажите Steam, SteamLibrary или папку Empyrion. При первом запуске редактор прочитает локальные файлы игры и найдёт установленные работы из Мастерской. Вход в Steam не требуется.
 4. Откройте файл `.epb` или проект из библиотеки. С нуля можно создать малый корабль **SV**, большой корабль **CV**, ховер **HV** или базу **BA**.
@@ -157,7 +170,7 @@
 <details>
 <summary>Проверка файлов, условия использования и сторонние компоненты</summary>
 
-У приложения нет цифровой подписи. Сравните SHA-256 архива с файлом `SHA256SUMS.txt` на [странице выпуска](https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.10.1). [Как проверить архив](docs/TRUST.md#русский) · [Зависимости и лицензии](docs/DEPENDENCIES.md)
+Редактор проверяет подпись Ed25519 списка обновлений и SHA-256 загруженного пакета. У EXE нет подписи Windows Authenticode. При ручном скачивании сравните SHA-256 установщика или ZIP с `SHA256SUMS.txt` на [странице выпуска](https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.11.0). [Проверка файлов](docs/TRUST.md#русский) · [Зависимости и лицензии](docs/DEPENDENCIES.md)
 
 Редактор бесплатный. Можно изменять и повторно использовать его оригинальный код, распространять свои версии без согласования с автором. Программа поставляется как есть, без гарантий. Не выдавайте чужую работу за свою и не используйте редактор во вред другим игрокам.
 

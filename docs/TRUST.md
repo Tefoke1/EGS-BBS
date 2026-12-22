@@ -6,7 +6,16 @@ EGS-BBS runs locally on Windows. Electron 45.3.3 hosts the editor, three.js r170
 
 The editor talks to a local service on `127.0.0.1`. Its renderer uses context isolation and a sandbox. The desktop bridge opens the folder picker, saves an EPB to a user-selected location and releases temporary import memory. Regular editing stays on the PC.
 
-Download the ZIP and `SHA256SUMS.txt` from the same release. Run `Get-FileHash .\EGS-BBS-0.10.1-windows-x64.zip -Algorithm SHA256` in PowerShell and compare the full hash. The EXE is unsigned. The release report lists the checks performed and VirusTotal lookup links. [Release and checks](https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.10.1)
+### Verify a download
+
+Download the installer or portable ZIP and `SHA256SUMS.txt` from [the same release](https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.11.0). Run the matching PowerShell command in your download folder. Compare the entire hash for that filename.
+
+```powershell
+Get-FileHash .\EGS-BBS-0.11.0-setup.exe -Algorithm SHA256
+Get-FileHash .\EGS-BBS-0.11.0-windows-x64.zip -Algorithm SHA256
+```
+
+The EXEs have no Windows Authenticode signature. For in-app updates the installed editor verifies the Ed25519 signature on release metadata with its built-in public key, then checks the installer size and SHA-256. A release listing alone cannot authorize installation. GitHub checks at startup and automatic downloads can be turned off. The portable edition requires a manual download.
 
 ## Русский
 
@@ -14,4 +23,13 @@ EGS-BBS работает локально в Windows. Интерфейс пос�
 
 Редактор связывается с локальной службой по адресу `127.0.0.1`. Включены изоляция контекста и песочница. Настольный интерфейс предоставляет выбор папки, сохранение EPB по указанному пользователем пути и освобождение временной памяти после импорта. Обычное редактирование выполняется на ПК.
 
-Скачайте ZIP и `SHA256SUMS.txt` из одного выпуска. Команда PowerShell выше вычислит SHA-256 архива. Сравните его целиком со значением в файле. EXE без цифровой подписи. В отчёте выпуска перечислены проведённые проверки и ссылки для поиска по хэшу в VirusTotal. [Выпуск и результаты проверок](https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.10.1)
+### Проверка файла
+
+Скачайте установщик или переносной ZIP и `SHA256SUMS.txt` из [одного выпуска](https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.11.0). В папке загрузки выполните команду PowerShell для своего файла. Сравните весь хеш со строкой для этого имени.
+
+```powershell
+Get-FileHash .\EGS-BBS-0.11.0-setup.exe -Algorithm SHA256
+Get-FileHash .\EGS-BBS-0.11.0-windows-x64.zip -Algorithm SHA256
+```
+
+У EXE нет подписи Windows Authenticode. При обновлении через редактор встроенный открытый ключ проверяет подпись Ed25519 списка обновлений. Затем редактор сверяет размер и SHA-256 установщика. Для установки одной записи в GitHub Releases недостаточно. Проверку GitHub при запуске и автозагрузку можно отключить. Переносную версию обновляют вручную.

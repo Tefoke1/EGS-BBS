@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.11.0 · 2026-12-22
+
+Game version: Empyrion 1.21 (build 5264) · Reforged Eden 2
+
+- Installed copies support GitHub updates. Automatic downloads are optional. Installation requires confirmation. Portable users download the next ZIP manually.
+- Restored textures on constructors, shield generators and other devices. Fixed missing trapdoors and trigger plates.
+- The editor validates new game data before replacing the cache after an Empyrion or RE2 update.
+- Click the version number to check for updates, expand individual release notes, copy diagnostics or open Boosty.
+
 ## 0.10.1 · 2026-12-17
 
 Game version: Empyrion 1.21 (build 5264) · Reforged Eden 2

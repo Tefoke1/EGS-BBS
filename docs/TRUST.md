@@ -8,14 +8,14 @@ The editor talks to a local service on `127.0.0.1`. Its renderer uses context is
 
 ### Verify a download
 
-Download the installer or portable ZIP and `SHA256SUMS.txt` from [the same release](https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.11.0). Run the matching PowerShell command in your download folder. Compare the entire hash for that filename.
+Download the installer or portable ZIP and `SHA256SUMS.txt` from [the same release](https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.11.2). Run the matching PowerShell command in your download folder. Compare the entire hash for that filename.
 
 ```powershell
-Get-FileHash .\EGS-BBS-0.11.0-setup.exe -Algorithm SHA256
-Get-FileHash .\EGS-BBS-0.11.0-windows-x64.zip -Algorithm SHA256
+Get-FileHash .\EGS-BBS-0.11.2-setup.exe -Algorithm SHA256
+Get-FileHash .\EGS-BBS-0.11.2-windows-x64.zip -Algorithm SHA256
 ```
 
-The EXEs have no Windows Authenticode signature. For in-app updates the installed editor verifies the Ed25519 signature on release metadata with its built-in public key, then checks the installer size and SHA-256. A release listing alone cannot authorize installation. GitHub checks at startup and automatic downloads can be turned off. The portable edition requires a manual download.
+The EXEs have no Windows Authenticode signature. For in-app updates both editions verify the Ed25519 signature on release metadata with the built-in public key, then check the package size and SHA-256. A release listing alone cannot authorize installation. GitHub checks at startup and automatic downloads can be turned off. For the old 0.11.0 ZIP, extract the new archive into an empty writable folder once.
 
 ## Русский
 
@@ -25,11 +25,11 @@ EGS-BBS работает локально в Windows. Интерфейс пос�
 
 ### Проверка файла
 
-Скачайте установщик или переносной ZIP и `SHA256SUMS.txt` из [одного выпуска](https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.11.0). В папке загрузки выполните команду PowerShell для своего файла. Сравните весь хеш со строкой для этого имени.
+Скачайте установщик или переносной ZIP и `SHA256SUMS.txt` из [одного выпуска](https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.11.2). В папке загрузки выполните команду PowerShell для своего файла. Сравните весь хеш со строкой для этого имени.
 
 ```powershell
-Get-FileHash .\EGS-BBS-0.11.0-setup.exe -Algorithm SHA256
-Get-FileHash .\EGS-BBS-0.11.0-windows-x64.zip -Algorithm SHA256
+Get-FileHash .\EGS-BBS-0.11.2-setup.exe -Algorithm SHA256
+Get-FileHash .\EGS-BBS-0.11.2-windows-x64.zip -Algorithm SHA256
 ```
 
-У EXE нет подписи Windows Authenticode. При обновлении через редактор встроенный открытый ключ проверяет подпись Ed25519 списка обновлений. Затем редактор сверяет размер и SHA-256 установщика. Для установки одной записи в GitHub Releases недостаточно. Проверку GitHub при запуске и автозагрузку можно отключить. Переносную версию обновляют вручную.
+У EXE нет подписи Windows Authenticode. Обе версии редактора проверяют подпись Ed25519 списка обновлений встроенным открытым ключом, затем сверяют размер и SHA-256 пакета. Для установки одной записи в GitHub Releases недостаточно. Проверку GitHub при запуске и автозагрузку можно отключить. Для перехода со старого ZIP 0.11.0 один раз распакуйте новый архив в пустую папку с правами записи.

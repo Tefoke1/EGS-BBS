@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.11.2 · 2026-12-23
+
+Game version: Empyrion 1.21 (build 5264) · Reforged Eden 2
+
+- Update either edition in one click. The editor saves your project and restarts.
+- Choose the folder, shortcuts and launch option during setup. Uninstalling from Windows keeps your projects and storage.
+- Click the version number to verify and repair editor files.
+- Installed copies of 0.11.0 get a 3.96 MB update. To move from the old ZIP, extract the new archive into an empty folder once.
+
 ## 0.11.0 · 2026-12-22
 
 Game version: Empyrion 1.21 (build 5264) · Reforged Eden 2

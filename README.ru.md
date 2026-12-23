@@ -2,8 +2,8 @@
 <p align="center"><img src="assets/studio/cover-ru.png" width="100%" alt="EGS-BBS · Инспектор чертежей и конструктор кораблей и баз"></p>
 
 <p align="center">
-  <a href="https://github.com/Tefoke1/EGS-BBS/releases/download/v0.11.0/EGS-BBS-0.11.0-setup.exe"><img src="assets/navigation/download-ru.svg" height="42" alt="Скачать установщик для Windows"></a>
-  <a href="https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.11.0"><img src="assets/navigation/app.svg" height="42" alt="EGS-BBS 0.11.0"></a>
+  <a href="https://github.com/Tefoke1/EGS-BBS/releases/download/v0.11.2/EGS-BBS-0.11.2-setup.exe"><img src="assets/navigation/download-ru.svg" height="42" alt="Скачать установщик для Windows"></a>
+  <a href="https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.11.2"><img src="assets/navigation/app.svg" height="42" alt="EGS-BBS 0.11.2"></a>
   <a href="https://store.steampowered.com/news/app/383120"><img src="assets/navigation/game.svg" height="42" alt="Empyrion 1.21 · 5264"></a>
   <a href="CHANGELOG.ru.md"><img src="assets/navigation/active-ru.svg" height="42" alt="В активной разработке"></a>
   <a href="README.md"><img src="assets/navigation/language-ru.svg" height="42" alt="English"></a>
@@ -22,11 +22,11 @@
 <tr><td align="center"><img src="assets/studio/orbit.gif" width="100%" alt="Kamonohashi MKIV в трёхмерном окне"></td><td align="center"><img src="assets/studio/sections.gif" width="100%" alt="Разрезы корабля по трём осям"></td></tr>
 </table>
 
-### Новое в 0.11.0
+### Новое в 0.11.2
 
-[Установленная версия](#start) получает обновления с GitHub. Нажмите на номер версии, чтобы настроить загрузку, открыть историю изменений, скопировать диагностику или поддержать автора на Boosty.
+**Обновление в один клик** работает и в установленной версии, и в [переносной](#start). Редактор сохранит проект, установит обновление и запустится снова.
 
-Исправлены текстуры конструкторов и генераторов щита, загрузка люков и нажимных плит. После обновления Empyrion или RE2 редактор проверяет новые данные перед заменой кэша.
+Нажмите на номер версии, чтобы проверить и восстановить файлы редактора, настроить проверку GitHub при запуске, скопировать диагностику или поддержать автора на Boosty.
 
 ### Частые задачи
 
@@ -43,10 +43,10 @@
 
 | Windows x64 | Как запустить | Обновления |
 | --- | --- | --- |
-| [Установщик](https://github.com/Tefoke1/EGS-BBS/releases/download/v0.11.0/EGS-BBS-0.11.0-setup.exe) | Запустите установщик. Ярлык появится в меню «Пуск». | Можно включить автозагрузку с GitHub. Установку подтверждаете вы. |
-| [Переносной ZIP](https://github.com/Tefoke1/EGS-BBS/releases/download/v0.11.0/EGS-BBS-0.11.0-windows-x64.zip) | Распакуйте архив в отдельную папку и запустите **EGS-BBS.exe**. | Редактор проверяет наличие выпусков. Новый ZIP скачивайте вручную. |
+| [Установщик](https://github.com/Tefoke1/EGS-BBS/releases/download/v0.11.2/EGS-BBS-0.11.2-setup.exe) | Выберите папку, ярлыки на рабочем столе и в меню «Пуск», запуск после установки. | Нажмите «Обновить» в редакторе. Проекты и хранилище сохранятся даже при удалении через Windows. |
+| [Переносной ZIP](https://github.com/Tefoke1/EGS-BBS/releases/download/v0.11.2/EGS-BBS-0.11.2-windows-x64.zip) | Распакуйте архив в пустую папку с правами записи. Запустите **EGS-BBS.exe** рядом с папкой **app**. | Обновляйте прямо в редакторе. Оставьте папку **app** рядом с файлом запуска. |
 
-**Переход с 0.10.1 и более ранних версий.** Чтобы получать обновления в редакторе, один раз запустите установщик. В настройках версии можно отключить проверку GitHub при запуске.
+**Переход с 0.11.0.** Если использовали установщик, нажмите на номер версии и проверьте обновления. Размер пакета — **3,96 МБ**. Если использовали старый ZIP, один раз распакуйте новый архив в пустую папку. Для более ранних версий выберите любой вариант из таблицы.
 
 1. Выберите один из вариантов выше. Python и Node.js уже в комплекте.
 2. Выберите язык и папку для моделей, резервных копий и съёмок. После обновления можно указать прежнюю папку.
@@ -170,7 +170,7 @@
 <details>
 <summary>Проверка файлов, условия использования и сторонние компоненты</summary>
 
-Редактор проверяет подпись Ed25519 списка обновлений и SHA-256 загруженного пакета. У EXE нет подписи Windows Authenticode. При ручном скачивании сравните SHA-256 установщика или ZIP с `SHA256SUMS.txt` на [странице выпуска](https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.11.0). [Проверка файлов](docs/TRUST.md#русский) · [Зависимости и лицензии](docs/DEPENDENCIES.md)
+Редактор проверяет подпись Ed25519 списка обновлений и SHA-256 загруженного пакета. У EXE нет подписи Windows Authenticode. При ручном скачивании сравните SHA-256 установщика или ZIP с `SHA256SUMS.txt` на [странице выпуска](https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.11.2). [Проверка файлов](docs/TRUST.md#русский) · [Зависимости и лицензии](docs/DEPENDENCIES.md)
 
 Редактор бесплатный. Можно изменять и повторно использовать его оригинальный код, распространять свои версии без согласования с автором. Программа поставляется как есть, без гарантий. Не выдавайте чужую работу за свою и не используйте редактор во вред другим игрокам.
 

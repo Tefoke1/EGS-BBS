@@ -2,8 +2,8 @@
 <p align="center"><img src="assets/studio/cover-en.png" width="100%" alt="EGS-BBS · Blueprint inspector and ship and base editor"></p>
 
 <p align="center">
-  <a href="https://github.com/Tefoke1/EGS-BBS/releases/download/v0.11.0/EGS-BBS-0.11.0-setup.exe"><img src="assets/navigation/download-en.svg" height="42" alt="Download the Windows installer"></a>
-  <a href="https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.11.0"><img src="assets/navigation/app.svg" height="42" alt="EGS-BBS 0.11.0"></a>
+  <a href="https://github.com/Tefoke1/EGS-BBS/releases/download/v0.11.2/EGS-BBS-0.11.2-setup.exe"><img src="assets/navigation/download-en.svg" height="42" alt="Download the Windows installer"></a>
+  <a href="https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.11.2"><img src="assets/navigation/app.svg" height="42" alt="EGS-BBS 0.11.2"></a>
   <a href="https://store.steampowered.com/news/app/383120"><img src="assets/navigation/game.svg" height="42" alt="Empyrion 1.21 · 5264"></a>
   <a href="CHANGELOG.md"><img src="assets/navigation/active-en.svg" height="42" alt="Active development"></a>
   <a href="README.ru.md"><img src="assets/navigation/language-en.svg" height="42" alt="Русский"></a>
@@ -22,11 +22,11 @@
 <tr><td align="center"><img src="assets/studio/orbit.gif" width="100%" alt="Kamonohashi MKIV in the 3D viewport"></td><td align="center"><img src="assets/studio/sections.gif" width="100%" alt="Successive cuts through the same ship on three axes"></td></tr>
 </table>
 
-### New in 0.11.0
+### New in 0.11.2
 
-The [installed edition](#start) supports updates from GitHub. Click the version number to manage downloads, expand individual release notes, copy diagnostics or support the author on Boosty.
+**One-click updates** now work in both the installed and [portable editions](#start). The editor saves your project, applies the update and restarts.
 
-Constructors and shield generators now show their missing textures. Trapdoors and trigger plates load correctly. After Empyrion or RE2 changes, the editor checks the new data before replacing its cache.
+Click the version number to verify and repair editor files, manage GitHub checks at startup, copy diagnostics or support the author on Boosty.
 
 ### Common tasks
 
@@ -43,10 +43,10 @@ Constructors and shield generators now show their missing textures. Trapdoors an
 
 | Windows x64 | First launch | Updates |
 | --- | --- | --- |
-| [Installer](https://github.com/Tefoke1/EGS-BBS/releases/download/v0.11.0/EGS-BBS-0.11.0-setup.exe) | Run setup. Use the Start menu shortcut to reopen EGS-BBS. | Enable automatic downloads from GitHub if you like. You confirm installation. |
-| [Portable ZIP](https://github.com/Tefoke1/EGS-BBS/releases/download/v0.11.0/EGS-BBS-0.11.0-windows-x64.zip) | Extract the entire ZIP into its own folder and run **EGS-BBS.exe**. | Check for new releases in the editor. Download the next ZIP manually. |
+| [Installer](https://github.com/Tefoke1/EGS-BBS/releases/download/v0.11.2/EGS-BBS-0.11.2-setup.exe) | Choose a folder, desktop and Start menu shortcuts, and whether to launch after setup. | Click **Update** in the editor. Windows uninstall also keeps your projects and storage. |
+| [Portable ZIP](https://github.com/Tefoke1/EGS-BBS/releases/download/v0.11.2/EGS-BBS-0.11.2-windows-x64.zip) | Extract everything into an empty writable folder. Run the top-level **EGS-BBS.exe** beside **app**. | Update in the editor. Keep the **app** folder next to the launcher. |
 
-**Upgrading from 0.10.1 or earlier?** Run the installer once to get in-app updates. Click the version number to turn off GitHub checks at startup.
+**Coming from 0.11.0?** If you used setup, click the version number and check for the **3.96 MB** update. If you used the old ZIP, extract the new ZIP into an empty folder once. From earlier releases, choose either download above.
 
 1. Choose either edition above. Both include Python and Node.js.
 2. Pick your language and a storage folder for cached models, recovery files and captures. You can reuse this folder after an upgrade.
@@ -170,7 +170,7 @@ Adjust lighting, exposure and framing. Fly manually, orbit the ship or arrange c
 <details>
 <summary>File verification, permissions and third-party software</summary>
 
-The updater verifies the Ed25519 signature on release metadata and the SHA-256 of the downloaded package. The EXEs have no Windows Authenticode signature. For manual downloads, compare the installer or ZIP hash with `SHA256SUMS.txt` in the [release](https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.11.0). [Verification guide](docs/TRUST.md#english) · [Dependencies and licenses](docs/DEPENDENCIES.md)
+The updater verifies the Ed25519 signature on release metadata and the SHA-256 of the downloaded package. The EXEs have no Windows Authenticode signature. For manual downloads, compare the installer or ZIP hash with `SHA256SUMS.txt` in the [release](https://github.com/Tefoke1/EGS-BBS/releases/tag/v0.11.2). [Verification guide](docs/TRUST.md#english) · [Dependencies and licenses](docs/DEPENDENCIES.md)
 
 You may use the editor for free, modify and reuse its original code and share your own versions without asking. It is provided as is, without warranty. Do not claim others’ work as your own or use the editor to harm other players.
 
